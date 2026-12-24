@@ -5,6 +5,8 @@ on:
     paths:
       - update.mjs
 
+  workflow_dispatch:
+
 jobs:
   update:
     runs-on: ubuntu-latest
