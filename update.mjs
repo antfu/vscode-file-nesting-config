@@ -171,6 +171,7 @@ const workspaces = [
   'turbo*',
   'workspace.json',
   'yarn*',
+  'nub*',
 ]
 
 const agentsConfigs = [
